@@ -379,7 +379,9 @@
 <rect class="b" x="805" y="127" width="12" height="12" rx="3" fill="#0e4429" style="animation-delay:1.400s"><title>2 on 2026-11-27</title></rect>
 <rect class="b" x="805" y="142" width="12" height="12" rx="3" fill="#006d32" style="animation-delay:1.425s"><title>6 on 2026-11-28</title></rect>
 <rect class="b" x="820" y="52" width="12" height="12" rx="3" fill="#26a641" style="animation-delay:1.300s"><title>10 on 2026-11-29</title></rect>
-<rect class="b" x="820" y="67" width="12" height="12" rx="3" fill="#006d32" style="animation-delay:1.325s"><title>8 on 2026-11-30</title></rect>
+<rect class="b" x="820" y="67" width="12" height="12" rx="3" fill="#006d32" style="animation-delay:1.325s"><title>9 on 2026-11-30</title></rect>
+<rect class="b" x="820" y="82" width="12" height="12" rx="3" fill="#161b22" style="animation-delay:1.350s"><title>0 on 2026-12-01</title></rect>
+<rect class="b" x="820" y="97" width="12" height="12" rx="3" fill="#161b22" style="animation-delay:1.375s"><title>0 on 2026-12-02</title></rect>
 <text x="8" y="77">Mon</text>
 <text x="8" y="107">Wed</text>
 <text x="8" y="137">Fri</text>
@@ -392,16 +394,16 @@
 <rect x="784" y="171" width="12" height="12" rx="3" fill="#69f0a0"/>
 <text x="803" y="181">More</text>
 <rect x="818" y="65" width="16" height="16" rx="4" fill="none" stroke="#69f0a0"><animate attributeName="opacity" values="1;0.1;1" dur="2s" repeatCount="indefinite"/></rect>
-<g class="b" style="animation-delay:1.20s"><text x="40" y="217" style="font-size:20px;font-weight:bold;fill:#c9d1d9">441</text><text x="40" y="233" style="font-size:10px">contributions / year</text></g>
-<g class="b" style="animation-delay:1.30s"><text x="170" y="217" style="font-size:20px;font-weight:bold;fill:#c9d1d9">57d</text><text x="170" y="233" style="font-size:10px">current streak</text></g>
+<g class="b" style="animation-delay:1.20s"><text x="40" y="217" style="font-size:20px;font-weight:bold;fill:#c9d1d9">442</text><text x="40" y="233" style="font-size:10px">contributions / year</text></g>
+<g class="b" style="animation-delay:1.30s"><text x="170" y="217" style="font-size:20px;font-weight:bold;fill:#c9d1d9">0d</text><text x="170" y="233" style="font-size:10px">current streak</text></g>
 <g class="b" style="animation-delay:1.40s"><text x="300" y="217" style="font-size:20px;font-weight:bold;fill:#c9d1d9">57d</text><text x="300" y="233" style="font-size:10px">longest streak</text></g>
 <g class="b" style="animation-delay:1.50s"><text x="430" y="217" style="font-size:20px;font-weight:bold;fill:#c9d1d9">26</text><text x="430" y="233" style="font-size:10px">best day · 05-26</text></g>
-<g class="b" style="animation-delay:1.60s"><text x="560" y="217" style="font-size:20px;font-weight:bold;fill:#c9d1d9">Nov 2026</text><text x="560" y="233" style="font-size:10px">busiest month · 61</text></g>
+<g class="b" style="animation-delay:1.60s"><text x="560" y="217" style="font-size:20px;font-weight:bold;fill:#c9d1d9">Nov 2026</text><text x="560" y="233" style="font-size:10px">busiest month · 62</text></g>
 <g class="b" style="animation-delay:1.70s"><text x="690" y="217" style="font-size:20px;font-weight:bold;fill:#c9d1d9">33%</text><text x="690" y="233" style="font-size:10px">active days · 122</text></g>
 <text x="40" y="253" style="fill:#58a6ff">weekday activity</text>
 <rect class="g" style="animation-delay:1.60s" x="40" y="297" width="22" height="14" rx="2" fill="#26a641"><title>S: 30</title></rect>
 <text x="51.0" y="324" text-anchor="middle" style="font-size:9px">S</text>
-<rect class="g" style="animation-delay:1.66s" x="70" y="277" width="22" height="34" rx="2" fill="#26a641"><title>M: 73</title></rect>
+<rect class="g" style="animation-delay:1.66s" x="70" y="276" width="22" height="35" rx="2" fill="#26a641"><title>M: 74</title></rect>
 <text x="81.0" y="324" text-anchor="middle" style="font-size:9px">M</text>
 <rect class="g" style="animation-delay:1.72s" x="100" y="261" width="22" height="50" rx="2" fill="#26a641"><title>T: 106</title></rect>
 <text x="111.0" y="324" text-anchor="middle" style="font-size:9px">T</text>
@@ -418,26 +420,28 @@
 <text x="351.0" y="324" text-anchor="middle" style="font-size:9px">N</text>
 <rect class="g" style="animation-delay:1.86s" x="370" y="286" width="22" height="25" rx="2" fill="#26a641"><title>D: 31</title></rect>
 <text x="381.0" y="324" text-anchor="middle" style="font-size:9px">D</text>
-<rect class="g" style="animation-delay:1.92s" x="400" y="265" width="22" height="46" rx="2" fill="#26a641"><title>J: 56</title></rect>
+<rect class="g" style="animation-delay:1.92s" x="400" y="266" width="22" height="45" rx="2" fill="#26a641"><title>J: 56</title></rect>
 <text x="411.0" y="324" text-anchor="middle" style="font-size:9px">J</text>
 <rect class="g" style="animation-delay:1.98s" x="430" y="291" width="22" height="20" rx="2" fill="#26a641"><title>F: 25</title></rect>
 <text x="441.0" y="324" text-anchor="middle" style="font-size:9px">F</text>
-<rect class="g" style="animation-delay:2.04s" x="460" y="273" width="22" height="38" rx="2" fill="#26a641"><title>M: 46</title></rect>
+<rect class="g" style="animation-delay:2.04s" x="460" y="274" width="22" height="37" rx="2" fill="#26a641"><title>M: 46</title></rect>
 <text x="471.0" y="324" text-anchor="middle" style="font-size:9px">M</text>
 <rect class="g" style="animation-delay:2.10s" x="490" y="280" width="22" height="31" rx="2" fill="#26a641"><title>A: 38</title></rect>
 <text x="501.0" y="324" text-anchor="middle" style="font-size:9px">A</text>
 <rect class="g" style="animation-delay:2.16s" x="520" y="288" width="22" height="23" rx="2" fill="#26a641"><title>M: 28</title></rect>
 <text x="531.0" y="324" text-anchor="middle" style="font-size:9px">M</text>
-<rect class="g" style="animation-delay:2.22s" x="550" y="278" width="22" height="33" rx="2" fill="#26a641"><title>J: 40</title></rect>
+<rect class="g" style="animation-delay:2.22s" x="550" y="279" width="22" height="32" rx="2" fill="#26a641"><title>J: 40</title></rect>
 <text x="561.0" y="324" text-anchor="middle" style="font-size:9px">J</text>
-<rect class="g" style="animation-delay:2.28s" x="580" y="265" width="22" height="46" rx="2" fill="#26a641"><title>J: 56</title></rect>
+<rect class="g" style="animation-delay:2.28s" x="580" y="266" width="22" height="45" rx="2" fill="#26a641"><title>J: 56</title></rect>
 <text x="591.0" y="324" text-anchor="middle" style="font-size:9px">J</text>
 <rect class="g" style="animation-delay:2.34s" x="610" y="309" width="22" height="2" rx="2" fill="#26a641"><title>A: 2</title></rect>
 <text x="621.0" y="324" text-anchor="middle" style="font-size:9px">A</text>
 <rect class="g" style="animation-delay:2.40s" x="640" y="300" width="22" height="11" rx="2" fill="#26a641"><title>S: 14</title></rect>
 <text x="651.0" y="324" text-anchor="middle" style="font-size:9px">S</text>
-<rect class="g" style="animation-delay:2.46s" x="670" y="275" width="22" height="36" rx="2" fill="#26a641"><title>O: 44</title></rect>
+<rect class="g" style="animation-delay:2.46s" x="670" y="276" width="22" height="35" rx="2" fill="#26a641"><title>O: 44</title></rect>
 <text x="681.0" y="324" text-anchor="middle" style="font-size:9px">O</text>
-<rect class="g" style="animation-delay:2.52s" x="700" y="261" width="22" height="50" rx="2" fill="#26a641"><title>N: 61</title></rect>
+<rect class="g" style="animation-delay:2.52s" x="700" y="261" width="22" height="50" rx="2" fill="#26a641"><title>N: 62</title></rect>
 <text x="711.0" y="324" text-anchor="middle" style="font-size:9px">N</text>
+<rect class="g" style="animation-delay:2.58s" x="730" y="309" width="22" height="2" rx="2" fill="#26a641"><title>D: 0</title></rect>
+<text x="741.0" y="324" text-anchor="middle" style="font-size:9px">D</text>
 </svg>
