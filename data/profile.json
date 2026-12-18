@@ -2,7 +2,7 @@
  "name": "ANAND CB",
  "bio": "Flutter Developer",
  "location": "Kerala, India",
- "repos": 114,
+ "repos": 115,
  "followers": 53,
  "following": 16,
  "created_at": "2022-10-11T06:18:42Z",
@@ -19,11 +19,11 @@
   ],
   [
    "Dart",
-   12
+   11
   ],
   [
    "JavaScript",
-   6
+   7
   ],
   [
    "CSS",
@@ -36,9 +36,14 @@
  ],
  "recent": [
   {
+   "name": "psc",
+   "language": "JavaScript",
+   "pushed_at": "2026-12-18T11:50:44Z"
+  },
+  {
    "name": "MeAnandCB",
    "language": "Python",
-   "pushed_at": "2026-12-16T17:21:47Z"
+   "pushed_at": "2026-12-17T13:20:25Z"
   },
   {
    "name": "kerala-jobs",
@@ -54,11 +59,6 @@
    "name": "Stock_any",
    "language": "JavaScript",
    "pushed_at": "2026-11-27T03:38:59Z"
-  },
-  {
-   "name": "WorkFlow",
-   "language": "JavaScript",
-   "pushed_at": "2026-11-22T09:55:13Z"
   }
  ]
 }
